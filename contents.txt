@@ -1,0 +1,4 @@
+../../../Enterprise/Templates/TP_ProductViewer/manifest.json
+../../../Enterprise/Templates/TP_ProductViewer/Config/config.ini
+../../../Enterprise/Templates/TP_ProductViewer/Media/TP_ProductViewer.png
+../../../Enterprise/Templates/TP_ProductViewer/Media/TP_ProductViewer_Preview.png
